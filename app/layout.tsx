@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "유한길 | 프로필",
-  description: "만들고, 배우고, 기록하는 사람, 유한길의 프로필 페이지입니다.",
+  description: "아이디어를 코드로 구현하는 개발자, 유한길의 프로필 페이지입니다.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

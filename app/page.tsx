@@ -1,5 +1,5 @@
 export default function Home() {
-  const keywords = ["만들기", "배움", "기록"];
+  const keywords = ["개발", "문제해결", "기술기록"];
 
   return (
     <div className="flex flex-1 items-center justify-center bg-zinc-50 px-6 py-16 text-zinc-900 dark:bg-zinc-950 dark:text-zinc-100">
@@ -17,7 +17,7 @@ export default function Home() {
           유한길
         </h1>
         <p className="mt-2 text-sm font-medium text-zinc-500 dark:text-zinc-400">
-          만들고, 배우고, 기록하는 사람
+          아이디어를 코드로 구현하는 개발자
         </p>
 
         {/* Subtle Divider */}
@@ -28,9 +28,9 @@ export default function Home() {
 
         {/* Bio */}
         <p className="max-w-sm break-keep text-base leading-relaxed text-zinc-600 dark:text-zinc-300">
-          안녕하세요, 유한길입니다. 머릿속 작은 아이디어를 직접 구현해보고,
-          그 과정에서 배운 것들을 차곡차곡 기록하는 것을 좋아합니다.
-          일상에 소소한 편리함과 즐거움을 더하는 일에 관심이 많습니다.
+          안녕하세요, 개발자 유한길입니다. 일상의 불편함을 코드로 해결하고,
+          더 나은 사용자 경험을 만드는 일에 즐거움을 느낍니다.
+          새로운 기술을 배우고 직접 만들어 보며, 그 과정에서 얻은 인사이트를 꾸준히 기록하고 있습니다.
         </p>
 
         {/* Keywords */}
